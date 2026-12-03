@@ -1,0 +1,30 @@
+{% extends 'base.html' %}{% block title %}Reports{% endblock %}{% block heading %}Reports & Data Import{% endblock %}{% block content %}
+{% for category, message in get_flashed_messages(with_categories=true) %}
+<div class="notice {{ category }}">{{ message }}</div>
+{% endfor %}
+<div class="grid two">
+  <div class="card">
+    <h3>Upload Transaction CSV</h3>
+    <p>Select a <b>.csv</b> file to update the StoreWise database.</p>
+    <form action="/api/upload-csv" method="post" enctype="multipart/form-data" class="upload-form">
+      <label for="csv_file">CSV file</label>
+      <input id="csv_file" name="csv_file" type="file" accept=".csv,text/csv" required>
+      <label for="import_mode">Import mode</label>
+      <select id="import_mode" name="import_mode">
+        <option value="append">Append to existing data</option>
+        <option value="replace">Replace existing data</option>
+      </select>
+      <button class="btn primary" type="submit">Upload CSV</button>
+    </form>
+    <p><b>Required columns:</b> customer_id, store, product, category, purchase_date, quantity, unit_price, total</p>
+  </div>
+  <div class="card">
+    <h3>Pipeline</h3>
+    <ol class="steps"><li>Load transaction data into SQLite.</li><li>Aggregate RFM features per customer.</li><li>Standardize features and run K-Means.</li><li>Evaluate clusters with inertia and silhouette score.</li><li>Train repeat-purchase classifier on historical customer events.</li><li>Expose results through Flask APIs and dashboards.</li></ol>
+  </div>
+</div>
+<div class="grid two">
+  <div class="card"><h3>Project Notes</h3><p><b>K-Means:</b> unsupervised clustering using recency, frequency, monetary value and average order value.</p><p><b>Prediction:</b> estimates probability of a repeat purchase within 30 days. It is not a guarantee.</p></div>
+  <div class="card"><h3>Chatbot</h3><p>The local analytics assistant works without an API key and answers from the uploaded dataset.</p></div>
+</div>
+{% endblock %}

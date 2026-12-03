@@ -1,0 +1,287 @@
+customer_id,store,product,category,purchase_date,quantity,unit_price,total
+1,City Mall,T-Shirt,Fashion,2026-04-02,1,1200,770.25
+1,Central Store,Novel,Books,2026-09-15,1,600,431.4
+1,Central Store,Shoes,Fashion,2026-05-02,1,3500,2453.94
+1,Central Store,Novel,Books,2026-09-21,2,600,1649.04
+1,Central Store,Coffee Maker,Home,2026-06-28,2,4800,8960.27
+1,Metro Store,Headphones,Electronics,2026-04-21,2,2500,6592.61
+1,City Mall,Laptop,Electronics,2026-09-02,2,55000,277988.82
+1,City Mall,T-Shirt,Fashion,2026-09-11,2,1200,1718.99
+1,Metro Store,Shoes,Fashion,2026-08-28,2,3500,8018.97
+1,Metro Store,T-Shirt,Fashion,2026-08-12,2,1200,3746.54
+1,City Mall,Backpack,Fashion,2026-04-20,1,2200,1618.62
+1,City Mall,Phone,Electronics,2026-07-15,1,28000,62931.45
+1,Central Store,Novel,Books,2026-07-26,1,600,443.26
+2,City Mall,Shoes,Fashion,2026-06-13,2,3500,15991.29
+2,City Mall,Blender,Home,2026-05-02,1,3200,2974.28
+2,Central Store,T-Shirt,Fashion,2026-06-22,2,1200,6716.08
+3,Metro Store,Laptop,Electronics,2026-04-01,1,55000,49271.88
+3,Metro Store,Notebook,Books,2026-05-10,1,250,603.39
+3,City Mall,Novel,Books,2026-04-01,1,600,442.72
+3,Metro Store,T-Shirt,Fashion,2026-08-13,2,1200,5300.79
+3,Central Store,Laptop,Electronics,2026-05-16,2,55000,125572.31
+3,City Mall,T-Shirt,Fashion,2026-05-07,1,1200,1075.02
+3,Metro Store,Laptop,Electronics,2026-06-22,2,55000,76736.79
+3,City Mall,Shoes,Fashion,2026-09-01,1,3500,2259.54
+3,City Mall,Blender,Home,2026-08-21,1,3200,3658.87
+3,City Mall,Blender,Home,2026-07-30,1,3200,7436.14
+3,City Mall,Shoes,Fashion,2026-06-02,2,3500,10181.83
+3,Central Store,Blender,Home,2026-06-28,1,3200,2070.59
+3,City Mall,Notebook,Books,2026-09-04,1,250,179.64
+3,Central Store,Laptop,Electronics,2026-06-30,1,55000,33503.47
+4,Metro Store,Blender,Home,2026-07-22,1,3200,8094.16
+4,Metro Store,Coffee Maker,Home,2026-06-24,1,4800,10539.57
+4,City Mall,Coffee Maker,Home,2026-04-03,2,4800,7453.49
+4,Central Store,Headphones,Electronics,2026-08-26,1,2500,3640.45
+4,Central Store,Shoes,Fashion,2026-06-06,1,3500,3538.1
+4,City Mall,T-Shirt,Fashion,2026-06-01,2,1200,1553.9
+4,Central Store,Headphones,Electronics,2026-08-30,1,2500,1829.88
+4,Central Store,Phone,Electronics,2026-06-12,2,28000,55758.77
+4,Metro Store,Phone,Electronics,2026-07-17,2,28000,119090.53
+4,Central Store,T-Shirt,Fashion,2026-08-14,2,1200,6353.86
+4,Central Store,T-Shirt,Fashion,2026-07-04,1,1200,958.11
+4,City Mall,Laptop,Electronics,2026-09-08,2,55000,110094.06
+5,City Mall,Headphones,Electronics,2026-04-27,1,2500,2427.83
+5,Central Store,Laptop,Electronics,2026-07-18,1,55000,80500.82
+5,City Mall,Backpack,Fashion,2026-04-04,1,2200,2045.31
+5,Metro Store,T-Shirt,Fashion,2026-09-20,2,1200,1587.35
+5,Metro Store,Notebook,Books,2026-05-16,1,250,217.99
+5,Metro Store,Phone,Electronics,2026-06-20,2,28000,62398.52
+5,City Mall,Phone,Electronics,2026-04-19,2,28000,92410.37
+5,Central Store,Novel,Books,2026-04-06,1,600,945.32
+5,Central Store,Phone,Electronics,2026-05-04,2,28000,34677.44
+5,City Mall,T-Shirt,Fashion,2026-08-01,2,1200,3713.22
+5,City Mall,T-Shirt,Fashion,2026-08-30,2,1200,1554.57
+6,City Mall,Backpack,Fashion,2026-08-12,1,2200,3435.74
+6,City Mall,Blender,Home,2026-09-03,2,3200,4561.86
+7,Metro Store,Novel,Books,2026-07-06,1,600,411.15
+7,Central Store,Laptop,Electronics,2026-04-05,2,55000,100432.53
+7,Central Store,Backpack,Fashion,2026-07-24,2,2200,5025.46
+7,City Mall,Phone,Electronics,2026-06-09,2,28000,72024.62
+7,Central Store,Shoes,Fashion,2026-06-17,2,3500,4399.02
+7,Metro Store,Blender,Home,2026-06-25,1,3200,7278.97
+7,Metro Store,Shoes,Fashion,2026-06-12,1,3500,2999.85
+7,City Mall,T-Shirt,Fashion,2026-06-25,1,1200,2052.12
+7,Central Store,Novel,Books,2026-09-15,2,600,1896.94
+7,Central Store,T-Shirt,Fashion,2026-09-13,1,1200,1843.52
+7,City Mall,Notebook,Books,2026-06-03,2,250,715.28
+8,City Mall,Shoes,Fashion,2026-09-22,2,3500,15108.03
+8,Metro Store,Novel,Books,2026-04-05,1,600,402.89
+8,City Mall,Notebook,Books,2026-07-08,2,250,367.16
+8,Central Store,T-Shirt,Fashion,2026-05-04,2,1200,3412.28
+8,City Mall,Shoes,Fashion,2026-04-02,2,3500,18365.88
+8,Metro Store,Phone,Electronics,2026-07-07,2,28000,38095.44
+8,Metro Store,Shoes,Fashion,2026-05-26,2,3500,11400.14
+8,Central Store,Blender,Home,2026-04-07,1,3200,3210.73
+8,Metro Store,T-Shirt,Fashion,2026-04-03,2,1200,2107.24
+8,Metro Store,Shoes,Fashion,2026-07-22,1,3500,2190.81
+8,Metro Store,Notebook,Books,2026-06-16,1,250,246.66
+9,City Mall,Laptop,Electronics,2026-08-08,1,55000,59593.94
+9,Metro Store,Novel,Books,2026-08-22,2,600,1038.08
+9,City Mall,Phone,Electronics,2026-06-01,2,28000,88222.96
+9,City Mall,Novel,Books,2026-08-13,2,600,3297.51
+9,Metro Store,Blender,Home,2026-04-12,2,3200,5937.65
+9,Central Store,Novel,Books,2026-06-02,2,600,1868.44
+9,Central Store,T-Shirt,Fashion,2026-05-07,1,1200,1676.73
+9,Central Store,Phone,Electronics,2026-07-30,1,28000,25742.6
+9,Central Store,Coffee Maker,Home,2026-06-08,2,4800,22782.35
+9,Metro Store,Shoes,Fashion,2026-04-28,2,3500,4737.53
+9,Metro Store,Blender,Home,2026-06-15,1,3200,5437.55
+9,Metro Store,Novel,Books,2026-06-03,1,600,896.82
+10,City Mall,Coffee Maker,Home,2026-04-16,1,4800,5290.33
+10,City Mall,Laptop,Electronics,2026-09-01,2,55000,79122.72
+10,Metro Store,Coffee Maker,Home,2026-09-10,1,4800,5328.27
+10,Metro Store,Coffee Maker,Home,2026-06-28,2,4800,13154.37
+10,Central Store,T-Shirt,Fashion,2026-05-25,2,1200,1555.14
+10,City Mall,Novel,Books,2026-07-27,1,600,1034.98
+10,Central Store,Headphones,Electronics,2026-08-02,1,2500,2690.67
+10,Central Store,Notebook,Books,2026-04-04,1,250,575.98
+10,Central Store,Notebook,Books,2026-06-20,1,250,371.07
+10,Central Store,Notebook,Books,2026-07-05,1,250,270.83
+10,City Mall,Notebook,Books,2026-06-13,1,250,705.42
+10,City Mall,Shoes,Fashion,2026-08-27,1,3500,3596.7
+11,City Mall,Laptop,Electronics,2026-09-05,2,55000,166620.89
+11,Metro Store,Backpack,Fashion,2026-08-26,1,2200,6076.8
+11,City Mall,Backpack,Fashion,2026-08-08,2,2200,11684.12
+11,Metro Store,Novel,Books,2026-05-26,2,600,3104.32
+11,Metro Store,Notebook,Books,2026-08-31,2,250,473.35
+11,Central Store,Blender,Home,2026-06-28,1,3200,8601.14
+11,Metro Store,Blender,Home,2026-06-24,2,3200,5789.13
+11,Central Store,Backpack,Fashion,2026-05-03,2,2200,7353.03
+11,City Mall,Novel,Books,2026-05-20,1,600,1313.53
+11,Central Store,Shoes,Fashion,2026-05-31,2,3500,18265.99
+11,City Mall,Headphones,Electronics,2026-07-06,2,2500,4582.39
+11,City Mall,Notebook,Books,2026-06-06,2,250,743.98
+11,Metro Store,Novel,Books,2026-07-15,2,600,2866.63
+11,Central Store,T-Shirt,Fashion,2026-07-04,1,1200,1063.44
+12,Central Store,Blender,Home,2026-08-28,2,3200,10246.8
+12,City Mall,T-Shirt,Fashion,2026-09-19,1,1200,1724.88
+12,Metro Store,Novel,Books,2026-05-04,1,600,391.56
+12,Metro Store,Phone,Electronics,2026-04-29,2,28000,34526.43
+12,Metro Store,Blender,Home,2026-09-09,2,3200,6285.7
+13,Central Store,Blender,Home,2026-08-15,1,3200,2291.76
+13,City Mall,Notebook,Books,2026-08-23,2,250,437.78
+13,Metro Store,Coffee Maker,Home,2026-05-30,1,4800,12992.5
+13,City Mall,T-Shirt,Fashion,2026-04-19,2,1200,1581.91
+13,Central Store,Headphones,Electronics,2026-04-06,1,2500,3891.2
+13,Central Store,Phone,Electronics,2026-08-13,1,28000,17682.02
+13,Central Store,Coffee Maker,Home,2026-07-10,2,4800,25363.47
+13,City Mall,Shoes,Fashion,2026-09-04,2,3500,18586.52
+14,Central Store,Shoes,Fashion,2026-04-10,2,3500,6191.03
+14,City Mall,T-Shirt,Fashion,2026-07-06,1,1200,1045.71
+14,City Mall,Notebook,Books,2026-07-07,2,250,1227.18
+14,Central Store,Coffee Maker,Home,2026-06-02,2,4800,24003.4
+14,Metro Store,Notebook,Books,2026-04-21,1,250,418.81
+14,Metro Store,Laptop,Electronics,2026-04-03,1,55000,35369.08
+14,City Mall,Notebook,Books,2026-05-25,1,250,269.73
+14,Metro Store,Blender,Home,2026-04-13,2,3200,14471.15
+14,City Mall,Headphones,Electronics,2026-07-02,2,2500,7157.91
+14,City Mall,Headphones,Electronics,2026-07-11,1,2500,5930.88
+14,Metro Store,Coffee Maker,Home,2026-07-20,1,4800,7102.42
+15,Metro Store,Novel,Books,2026-05-13,2,600,1168.77
+15,Metro Store,Notebook,Books,2026-08-01,2,250,363.17
+16,Metro Store,Blender,Home,2026-08-13,1,3200,2747.71
+16,Central Store,Novel,Books,2026-07-27,1,600,426.58
+16,City Mall,Blender,Home,2026-05-18,1,3200,3341.8
+16,Central Store,T-Shirt,Fashion,2026-05-25,2,1200,5847.88
+16,Metro Store,Blender,Home,2026-09-05,1,3200,3088.24
+16,Metro Store,Coffee Maker,Home,2026-09-22,2,4800,16275.95
+16,Metro Store,T-Shirt,Fashion,2026-05-08,2,1200,6657.47
+16,Metro Store,Backpack,Fashion,2026-05-29,2,2200,11171.33
+16,Central Store,Shoes,Fashion,2026-06-09,1,3500,3575.39
+17,Central Store,Coffee Maker,Home,2026-05-19,2,4800,11006.63
+17,City Mall,Phone,Electronics,2026-08-28,2,28000,155527.41
+17,Central Store,Blender,Home,2026-04-08,1,3200,8533.87
+17,City Mall,Headphones,Electronics,2026-06-28,2,2500,8133.43
+17,City Mall,Coffee Maker,Home,2026-07-03,1,4800,13266.36
+17,City Mall,Blender,Home,2026-04-14,1,3200,3312.76
+17,City Mall,T-Shirt,Fashion,2026-08-28,1,1200,3222.09
+17,Central Store,Headphones,Electronics,2026-09-15,2,2500,6749.32
+17,Central Store,Backpack,Fashion,2026-06-04,1,2200,3095.43
+17,Central Store,Shoes,Fashion,2026-08-10,2,3500,7138.45
+17,City Mall,Headphones,Electronics,2026-05-18,2,2500,5179.57
+17,Metro Store,Phone,Electronics,2026-05-28,1,28000,41510.49
+17,Metro Store,Laptop,Electronics,2026-09-04,2,55000,123239.91
+17,Metro Store,Backpack,Fashion,2026-07-20,2,2200,11458.5
+18,Metro Store,Headphones,Electronics,2026-04-28,1,2500,3616.53
+18,Central Store,T-Shirt,Fashion,2026-07-14,1,1200,3430.15
+18,Central Store,Notebook,Books,2026-07-11,1,250,701.99
+18,Metro Store,Notebook,Books,2026-04-17,2,250,457.85
+18,Metro Store,Phone,Electronics,2026-07-05,1,28000,21972.01
+18,Metro Store,Laptop,Electronics,2026-07-09,2,55000,82367.51
+18,City Mall,Coffee Maker,Home,2026-05-10,1,4800,6553.72
+18,City Mall,T-Shirt,Fashion,2026-07-09,1,1200,2781.27
+18,Central Store,Backpack,Fashion,2026-08-17,1,2200,1525.37
+19,Metro Store,Coffee Maker,Home,2026-05-29,1,4800,3122.57
+19,City Mall,T-Shirt,Fashion,2026-08-26,2,1200,3948.21
+19,Central Store,Shoes,Fashion,2026-04-19,2,3500,9003.83
+19,Metro Store,Headphones,Electronics,2026-04-09,2,2500,8421.12
+19,Metro Store,Headphones,Electronics,2026-07-07,1,2500,1511.31
+19,Metro Store,Headphones,Electronics,2026-06-15,1,2500,2301.1
+19,City Mall,Backpack,Fashion,2026-06-08,2,2200,4515.29
+19,City Mall,Headphones,Electronics,2026-09-14,2,2500,7760.22
+19,Central Store,Backpack,Fashion,2026-06-22,1,2200,2162.63
+19,Central Store,Backpack,Fashion,2026-08-05,2,2200,5729.89
+19,Metro Store,Blender,Home,2026-09-10,1,3200,2349.38
+19,City Mall,Shoes,Fashion,2026-09-05,1,3500,3801.33
+19,Central Store,Shoes,Fashion,2026-06-30,1,3500,3828.71
+19,City Mall,Notebook,Books,2026-08-20,1,250,233.3
+20,Metro Store,Laptop,Electronics,2026-04-25,1,55000,46995.2
+20,City Mall,Laptop,Electronics,2026-06-07,1,55000,51128.56
+20,City Mall,Headphones,Electronics,2026-05-14,1,2500,3723.28
+20,City Mall,Headphones,Electronics,2026-04-07,2,2500,3504.03
+20,Metro Store,T-Shirt,Fashion,2026-09-07,2,1200,1752.24
+20,Central Store,Coffee Maker,Home,2026-06-01,2,4800,25339.9
+20,Metro Store,Headphones,Electronics,2026-08-21,2,2500,3613.71
+20,City Mall,Notebook,Books,2026-05-29,2,250,723.2
+20,City Mall,Notebook,Books,2026-04-08,2,250,307.91
+20,Metro Store,Novel,Books,2026-06-09,1,600,587.41
+20,Metro Store,Blender,Home,2026-07-04,2,3200,4367.09
+20,Metro Store,Backpack,Fashion,2026-03-31,2,2200,4234.08
+21,City Mall,Coffee Maker,Home,2026-08-20,1,4800,7728.31
+21,City Mall,Laptop,Electronics,2026-06-24,2,55000,289026.09
+21,Central Store,Coffee Maker,Home,2026-06-24,1,4800,8211.74
+22,Metro Store,Blender,Home,2026-05-03,1,3200,5300.08
+22,City Mall,Headphones,Electronics,2026-05-02,2,2500,12777.88
+22,Central Store,Notebook,Books,2026-09-15,1,250,387.26
+22,Central Store,T-Shirt,Fashion,2026-09-21,2,1200,4055.26
+22,City Mall,Phone,Electronics,2026-08-30,2,28000,34138.32
+22,Central Store,Novel,Books,2026-06-27,1,600,1444.29
+22,Central Store,Backpack,Fashion,2026-09-09,2,2200,3284.75
+22,City Mall,Phone,Electronics,2026-06-01,1,28000,44192.01
+22,Central Store,Coffee Maker,Home,2026-07-15,2,4800,24770.95
+22,City Mall,Novel,Books,2026-07-12,1,600,400.49
+22,Central Store,Notebook,Books,2026-09-11,2,250,756.06
+22,Central Store,Coffee Maker,Home,2026-07-30,1,4800,6136.6
+23,Metro Store,Laptop,Electronics,2026-08-20,2,55000,118151.47
+23,Metro Store,Novel,Books,2026-09-04,1,600,900.07
+23,City Mall,Laptop,Electronics,2026-07-04,2,55000,65882.93
+24,Central Store,Coffee Maker,Home,2026-07-01,2,4800,5944.19
+24,Metro Store,Notebook,Books,2026-08-31,2,250,824.71
+24,Central Store,Headphones,Electronics,2026-05-11,1,2500,6129.39
+24,Central Store,Coffee Maker,Home,2026-06-29,2,4800,10307.92
+24,Metro Store,Headphones,Electronics,2026-06-25,1,2500,2522.95
+24,Central Store,Phone,Electronics,2026-08-03,1,28000,36995.34
+24,City Mall,Notebook,Books,2026-08-08,1,250,188.66
+24,City Mall,Blender,Home,2026-04-01,2,3200,17221.34
+24,Metro Store,Notebook,Books,2026-08-15,2,250,831.96
+24,City Mall,Headphones,Electronics,2026-07-14,2,2500,7369.97
+24,Metro Store,Laptop,Electronics,2026-05-27,2,55000,165363.18
+24,City Mall,Laptop,Electronics,2026-09-03,1,55000,79251.26
+25,City Mall,Novel,Books,2026-07-02,1,600,590.95
+25,Metro Store,Blender,Home,2026-08-27,1,3200,9098.53
+25,City Mall,Headphones,Electronics,2026-06-02,1,2500,5385.89
+25,Metro Store,Novel,Books,2026-06-15,1,600,863.25
+25,Metro Store,Backpack,Fashion,2026-09-06,1,2200,3586.33
+25,Central Store,Headphones,Electronics,2026-06-29,2,2500,4676.22
+25,City Mall,Notebook,Books,2026-04-08,1,250,421.88
+25,City Mall,Coffee Maker,Home,2026-07-05,1,4800,3455.8
+25,City Mall,Coffee Maker,Home,2026-04-10,2,4800,7351.38
+25,Central Store,Coffee Maker,Home,2026-08-07,2,4800,12318.76
+25,Central Store,Backpack,Fashion,2026-08-14,2,2200,3993.45
+26,Metro Store,Novel,Books,2026-04-23,1,600,629.15
+26,Central Store,Phone,Electronics,2026-06-02,1,28000,25319.11
+26,City Mall,Coffee Maker,Home,2026-06-01,2,4800,10107.93
+26,Metro Store,T-Shirt,Fashion,2026-07-05,2,1200,2208.48
+26,Metro Store,Shoes,Fashion,2026-05-27,2,3500,18436.11
+26,Central Store,Coffee Maker,Home,2026-04-21,2,4800,10942.85
+26,Central Store,T-Shirt,Fashion,2026-05-04,1,1200,1876.24
+26,Metro Store,Novel,Books,2026-07-15,1,600,561.31
+26,Metro Store,Novel,Books,2026-07-28,1,600,461.71
+26,Metro Store,Backpack,Fashion,2026-05-17,1,2200,5359.58
+26,Central Store,Shoes,Fashion,2026-07-27,2,3500,12057.75
+26,Central Store,Backpack,Fashion,2026-08-16,1,2200,3635.78
+26,City Mall,Laptop,Electronics,2026-08-18,2,55000,309435.18
+26,Metro Store,Blender,Home,2026-09-18,2,3200,4635.03
+27,Metro Store,Notebook,Books,2026-07-24,2,250,662.52
+27,Central Store,Headphones,Electronics,2026-09-06,1,2500,5759.57
+27,Metro Store,Blender,Home,2026-08-17,1,3200,3326.68
+27,Metro Store,Coffee Maker,Home,2026-04-29,1,4800,4965.33
+27,City Mall,Phone,Electronics,2026-09-05,1,28000,42295.91
+27,City Mall,Novel,Books,2026-09-11,1,600,1450.7
+27,Central Store,Coffee Maker,Home,2026-06-23,2,4800,6223.36
+27,City Mall,Backpack,Fashion,2026-04-27,1,2200,1647.62
+27,Central Store,Backpack,Fashion,2026-04-11,1,2200,2848.89
+27,City Mall,Blender,Home,2026-09-06,2,3200,6652.93
+27,Central Store,Blender,Home,2026-08-02,1,3200,2101.19
+27,Central Store,Backpack,Fashion,2026-07-20,2,2200,11050.77
+27,Metro Store,Shoes,Fashion,2026-04-08,2,3500,4689.75
+28,Central Store,Coffee Maker,Home,2026-06-28,2,4800,26841.39
+28,City Mall,Blender,Home,2026-09-01,2,3200,9217.96
+28,Metro Store,Coffee Maker,Home,2026-05-06,1,4800,4700.07
+28,Metro Store,Backpack,Fashion,2026-07-06,1,2200,2884.27
+28,Metro Store,Notebook,Books,2026-06-25,2,250,1124.99
+28,City Mall,Laptop,Electronics,2026-07-14,2,55000,284475.25
+28,City Mall,Laptop,Electronics,2026-06-21,1,55000,144561.34
+28,Central Store,Phone,Electronics,2026-09-14,1,28000,62498.37
+29,Central Store,Backpack,Fashion,2026-04-21,2,2200,3495.31
+29,Central Store,Blender,Home,2026-04-29,2,3200,4307.99
+29,Central Store,Novel,Books,2026-07-21,2,600,1744.94
+29,Central Store,Laptop,Electronics,2026-05-02,1,55000,137460.56
+29,Metro Store,T-Shirt,Fashion,2026-04-19,2,1200,2546.91
+29,Central Store,Blender,Home,2026-05-30,1,3200,1986.41
+29,Metro Store,Blender,Home,2026-04-05,1,3200,5247.14
+30,Central Store,Phone,Electronics,2026-08-02,2,28000,39302.97
+30,City Mall,Shoes,Fashion,2026-05-26,2,3500,9007.79
+30,City Mall,Phone,Electronics,2026-05-23,1,28000,60880.71
+30,Metro Store,Coffee Maker,Home,2026-08-21,2,4800,7371.85
